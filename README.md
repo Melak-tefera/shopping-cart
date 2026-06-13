@@ -1,1 +1,1 @@
-Shopping cart
+Shopping carts
